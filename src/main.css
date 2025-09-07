@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.body{
+    display: grid;
+    grid-template-columns:1fr 5fr ;
+    grid-template-rows: 1fr 4fr;
+    height: 100vh;
+}
+
+.new{
+    background-color: rgba(0, 255, 255, 0.498);
+    border: none;
+    padding: 10px;
+    border-radius: 34px;
+    margin: auto;
+}
+
+.maintitle{
+    background-color: rgb(19, 1, 1);
+    color: white;
+    font-size: x-large;
+    font-weight: 600;
+}
+
+.sidebar{
+    background-color: rgb(58, 58, 57);
+}
+
+.menu{
+    border: 2px solid black;
+    background-color: rgb(1, 60, 90);
+    display: flex;
+
+}
+
+.content{
+    background-color: rgba(97, 95, 96, 0.904);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+    grid-auto-rows: max-content;
+    gap: 20px;
+    padding: 45px;
+}
+
+.item{
+    height: max-content;
+    background-color: rgb(238, 201, 151);
+    padding: 20px;
+    transition:  max-height 1s ease;
+
+}
+
+.todo{
+    background-color: white;
+    margin-bottom: 5px;
+    transition: 2s;
+    
+}
+
+.item .pname{
+    display: flex;
+    
+}
+
+img{
+    margin-left: auto;
+    height: 2em;
+    transition: 0.3s;
+    z-index: 5;
+}
+
+img.clicked{
+    transform: rotate(180deg);
+    transition: 0.5s;
+}
+
+.invisible{
+    display: none;
+}
+
+form{
+    position: absolute;
+    background-color: rgb(148, 110, 110);
+    top:200px;
+    left: 500px;
+    padding: 25px;
+    border-radius: 10px;
+    z-index: 10;
+
+}
+
+form fieldset{
+    border: none;
+}
+
